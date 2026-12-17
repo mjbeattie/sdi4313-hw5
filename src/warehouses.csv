@@ -1,0 +1,5 @@
+warehouse_id,city,region,monthly_capacity
+W101,Oklahoma City,Central,2500
+W102,Tulsa,Northeast,2000
+W103,Dallas,South,2800
+W104,Wichita,North,2200
