@@ -1,5 +1,5 @@
 [project]
-name = "sdi4313-hw4"
+name = "sdi4313-hw5"
 version = "0.1.0"
 requires-python = ">=3.12"
 dependencies = [
